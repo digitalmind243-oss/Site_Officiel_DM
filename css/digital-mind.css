@@ -1,0 +1,45 @@
+/* dm */
+.nav__brand{display:inline-flex;align-items:center;gap:.5em}.dm-brandlogo{height:1.25em;width:auto}
+.m-btn::before,.m-btn-2::before{display:none}.m-btn,.m-btn-2{padding:0 26px}
+#hero .dot-grid{z-index:-1}
+#footer .footer__bye{padding-top:0;font-size:min(21vw,34svh)}@media (min-width:900px) and (orientation:landscape){#footer .footer__bye{font-size:min(15vw,34svh)}}
+/* membres : deux rangées qui défilent en sens inverse */
+.dm-team{position:relative;z-index:2;background:var(--color-2);color:var(--color-1);padding:var(--space-2) var(--space-1)}
+.dm-team__head{display:grid;gap:18px;max-width:46rem;margin-bottom:clamp(36px,6vw,80px)}.dm-team__head p{color:var(--color-6)}
+.dm-rows{display:grid;gap:clamp(18px,2.4vw,32px)}
+.dm-row{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+.dm-track{list-style:none;margin:0;padding:0;display:flex;width:max-content;animation:dm-scroll var(--dur,60s) linear infinite}
+.dm-row--rev .dm-track{animation-direction:reverse}.dm-row:hover .dm-track,.dm-row:focus-within .dm-track{animation-play-state:paused}
+@keyframes dm-scroll{to{transform:translateX(-50%)}}
+.tm-card{position:relative;flex:none;box-sizing:border-box;width:clamp(260px,76vw,360px);min-height:440px;margin-right:clamp(16px,2vw,28px);padding:36px 28px 96px;border-radius:44px;background:#0b0d14;border:1px solid color-mix(in srgb,var(--color-2) 8%,transparent);text-align:center;overflow:hidden;isolation:isolate}
+.tm-card::after{content:"";position:absolute;inset:auto -10% -12% -10%;height:62%;z-index:-1;background:radial-gradient(60% 70% at 50% 100%,rgba(71,160,255,.85),rgba(47,107,255,.35) 45%,transparent 72%);}
+
+.tm-avatar{position:relative;width:112px;height:112px;margin:0 auto 22px;padding:3px;border-radius:50%;overflow:hidden;background:linear-gradient(135deg,#2f6bff,#7fd6ff)}
+.tm-avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;background:var(--color-7)}
+.tm-name{margin:0;font-size:clamp(22px,2.2vw,28px);line-height:1.15;letter-spacing:-.01em}.tm-role{margin:6px 0 0;color:#7fb2ff;font-size:15px}
+.tm-bio{margin:18px 0 0;color:var(--color-5);font-size:16px;line-height:1.45}
+.tm-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:18px 0 0;padding:0;list-style:none}.tm-tags li{padding:5px 12px;border-radius:99px;border:1px solid color-mix(in srgb,var(--color-2) 22%,transparent);font-size:13px}
+@keyframes dm-spin{to{transform:rotate(360deg)}}@keyframes dm-drift{from{transform:scale(1.02)}to{transform:scale(1.14)}}
+.dm-marquee{position:relative;z-index:2;overflow:hidden;display:flex;background:var(--color-1);color:var(--color-2);padding:clamp(28px,5vw,56px) 0;white-space:nowrap}
+.dm-marquee__track{list-style:none;margin:0;padding:0 0 0 2.5rem;display:flex;gap:2.5rem;flex:none;animation:dm-marq 32s linear infinite}.dm-marquee__track li{display:flex;align-items:center;font-size:clamp(22px,3.4vw,44px);font-weight:700}.dm-marquee__track .dm-sep{height:1em;width:auto;margin-left:2.5rem}
+@keyframes dm-marq{to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.dm-row{overflow-x:auto}.dm-track,.dm-marquee__track,.tm-avatar::before,.tm-avatar img{animation:none}.tm-card{transition:none}}
+
+/* ---- Membres (section blanche) : cartes qui se redressent, portrait révélé + parallaxe au défilement ---- */
+.dm-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:clamp(18px,2.4vw,34px)}
+.tm-person{position:relative;padding:14px 14px 28px;border-radius:34px;background:var(--color-4);overflow:hidden}
+.tm-person:nth-child(odd){--tilt:-3deg}.tm-person:nth-child(even){--tilt:3deg}
+.tm-person__photo{position:relative;aspect-ratio:4/5;border-radius:24px;overflow:hidden;background:var(--color-7)}
+.tm-person__photo img{position:absolute;left:0;top:-9%;width:100%;height:118%;object-fit:cover;transition:scale .6s cubic-bezier(.16,.84,.24,1)}
+.tm-person:hover .tm-person__photo img{scale:1.06}
+.tm-person__name{margin:20px 10px 2px;font-size:clamp(21px,2vw,27px);line-height:1.15;letter-spacing:-.01em;color:var(--color-1)}
+.tm-person__role{margin:0 10px;color:#2f6bff;font-size:15px;font-weight:600}
+.tm-person__bio{margin:14px 10px 0;color:var(--color-6);font-size:16px;line-height:1.45}
+.tm-person .tm-tags{justify-content:flex-start;margin:16px 10px 0}.tm-person .tm-tags li{border-color:rgba(7,13,28,.2);color:var(--color-1)}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){
+.tm-person{animation:tp-in linear both;animation-timeline:view();animation-range:entry 0% entry 75%}
+.tm-person__photo{animation:tp-clip linear both;animation-timeline:view();animation-range:entry 10% entry 90%}
+.tm-person__photo img{animation:tp-par linear both;animation-timeline:view();animation-range:cover}
+@keyframes tp-in{from{opacity:0;transform:translateY(90px) rotate(var(--tilt,3deg)) scale(.9)}to{opacity:1;transform:none}}
+@keyframes tp-clip{from{clip-path:inset(100% 0 0 0 round 24px)}to{clip-path:inset(0 0 0 0 round 24px)}}
+@keyframes tp-par{from{transform:translateY(-6%)}to{transform:translateY(6%)}}}}

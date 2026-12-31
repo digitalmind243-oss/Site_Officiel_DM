@@ -1,0 +1,388 @@
+<!doctype html>
+<!-- Digital Mind — site vitrine. Un seul HTML, CSS et JS séparés, sans bibliothèque. Photos : Unsplash License. Polices : Google Fonts (OFL). -->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Mind — marketing digital et services informatiques</title>
+<meta name="description" content="Digital Mind, agence de marketing digital et de services informatiques à Bukavu : sites web, applications mobiles, design, cloud et cybersécurité.">
+<meta name="claude:search" content="Site d’agence Digital Mind à Bukavu : marketing digital, développement web et mobile, design UI/UX, cloud et cybersécurité. Page unique animée au défilement, avec équipe, projets, méthode, FAQ et formulaire de contact. Style agence créative noir et bleu.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Digital Mind — marketing digital et services informatiques">
+<meta property="og:description" content="Digital Mind, agence de marketing digital et de services informatiques à Bukavu : sites web, applications mobiles, design, cloud et cybersécurité.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/images/logo-blue.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" href="https://fonts.gstatic.com/s/gabarito/v9/QGYtz_0dZAGKJJ4t3HtoW4U.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="https://fonts.gstatic.com/s/onest/v11/gNMKW3F-SZuj7xmf-HY.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/motion.css">
+<link rel="stylesheet" href="css/dot-grid.css">
+<link rel="stylesheet" href="css/digital-mind.css">
+<link rel="stylesheet" href="css/hero-logo.css">
+</head>
+<body class="m-text">
+<a class="skip" href="#main">Skip to content</a>
+<!-- navigation: fixed top bar: wordmark, section links, Start a project button; phone menu overlay -->
+<header id="navigation" class="nav" data-dm-section="navigation">
+  <a class="nav__brand" href="#hero" aria-label="Digital Mind, retour en haut"><img class="dm-brandlogo" src="assets/images/logo-blue.png" alt="" width="14" height="32">Digital Mind</a>
+  <nav class="nav__links" aria-label="Main">
+    <ul data-dm-items>
+      <li><a class="m-link-2" href="#work">Projets</a></li>
+      <li><a class="m-link-2" href="#capabilities">Services</a></li>
+      <li><a class="m-link-2" href="#method">Méthode</a></li>
+      <li><a class="m-link-2" href="#team">Équipe</a></li>
+      <li><a class="m-link-2" href="#faq">FAQ</a></li>
+    </ul>
+  </nav>
+  <a class="m-btn nav__cta" href="#contact"><span class="m-btn__label">Démarrer un projet</span></a>
+  <button class="m-btn-2 nav__menu" type="button" popovertarget="menu"><span class="m-btn__label">Menu</span></button>
+  <div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu" popover>
+    <div class="menu__top"><button class="m-icon menu__close" type="button" aria-label="Close the menu" popovertarget="menu" popovertargetaction="hide" autofocus><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3 3 13"/></svg></button></div>
+    <ul class="menu__list" data-dm-items>
+      <li><a href="#work">Projets</a></li>
+      <li><a href="#capabilities">Services</a></li>
+      <li><a href="#method">Méthode</a></li>
+      <li><a href="#team">Équipe</a></li>
+      <li><a href="#journal">Conseils</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <p class="m-text menu__foot">digitalmind243@gmail.com / Bukavu, RDC</p>
+  </div>
+</header>
+<main id="main">
+<!-- hero: first screen: a one-word greeting whose full stop is a giant round photo (demo: "Hello") (animation: scene:hero) -->
+<section id="hero" data-dm-section="hero" aria-labelledby="hero-title">
+  <div class="dot-grid" data-dot-grid aria-hidden="true"></div>
+  <div class="hero__visual" aria-hidden="true"><svg class="hero-logo" viewBox="0 0 430 950" preserveAspectRatio="xMidYMid meet"><defs><linearGradient id="hl-stroke" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7fd6ff"/><stop offset="1" stop-color="#2f6bff"/></linearGradient><linearGradient id="hl-fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f6bff" stop-opacity=".16"/><stop offset="1" stop-color="#2f6bff" stop-opacity=".02"/></linearGradient></defs><g style="--d:12;--sy:-150;--rot:-7;--sc:.55"><polygon points="55,192 112,275 108,662 52,580" pathLength="1" style="--dl:0.3s"/></g><g style="--d:26;--sy:-260;--rot:0;--sc:.2"><polygon points="190,10 244,95 246,925 184,850" pathLength="1" style="--dl:0.6s"/></g><g style="--d:18;--sy:-190;--rot:7;--sc:.4"><polygon points="324,277 380,360 380,895 318,820" pathLength="1" style="--dl:0.9s"/></g></svg></div>
+  <div class="hero__intro">
+    <p class="m-text-5 hero__lead">Nous sommes Digital Mind, agence de marketing digital et de services informatiques. Innover aujourd’hui, bâtir demain : parlons de votre projet.</p>
+    <a class="m-link hero__link" href="#work"><span class="m-link__label">Voir nos projets</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+  </div>
+  <h1 class="m-text-2 hero__title" id="hero-title" style="--len:5"><span class="hero__word"><span class="hero__mask"><span class="hero__glyphs">Salut</span></span></span></h1>
+</section>
+
+<!-- statement: two-line statement of what the studio does, a lead paragraph and an index of links into the page (animation: scene:statement) -->
+<section id="statement" data-dm-section="statement" aria-labelledby="statement-title">
+  <h2 class="m-text-3 statement__title" id="statement-title"><span class="statement__line">Nous innovons</span><span class="statement__line">avec&nbsp;vous</span></h2>
+  <div class="statement__body">
+    <p class="m-text-5 statement__lead" data-dm-motion="ink" data-dm-split="words">Digital Mind réunit marketing digital et services informatiques sous un même toit : stratégie, design, développement, cloud et sécurité. Une équipe jeune et passionnée qui met son expertise au service de vos idées, avec des solutions sur mesure, performantes, modernes et évolutives.</p>
+    <nav class="statement__index" aria-label="Sur cette page" data-dm-motion="arrive" data-dm-enter="85%">
+      <ul data-dm-items>
+        <li><a class="m-link" href="#work"><span class="m-link__label">Nos projets</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+        <li><a class="m-link" href="#capabilities"><span class="m-link__label">Nos services</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+        <li><a class="m-link" href="#method"><span class="m-link__label">Notre méthode</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+        <li><a class="m-link" href="#team"><span class="m-link__label">L’équipe</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+        <li><a class="m-link" href="#journal"><span class="m-link__label">Conseils</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+        <li><a class="m-link" href="#contact"><span class="m-link__label">Démarrer un projet</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a></li>
+      </ul>
+    </nav>
+  </div>
+</section>
+
+<!-- work: case studies: five large cards on a horizontal track (demo: five client launches) (animation: scene:work) -->
+<section id="work" data-dm-section="work" aria-labelledby="work-title" data-dm-box="work">
+  <div class="work__plate" aria-hidden="true"></div>
+  <div class="work__stage">
+    <div class="work__head">
+      <h2 class="m-text-3" id="work-title">Nos projets</h2>
+      <p class="m-text-5 work__lead">Cinq types de réalisations que nous concevons, déployons et faisons grandir.</p>
+    </div>
+    <div class="work__window">
+      <ul class="work__track" data-dm-items data-dm-fixed="5" data-dm-box="work-track@section">
+        <li class="case" data-dm-box="work-case">
+          <div class="case__media"><img class="case__img" src="assets/images/Nos_Projets/Site_Web.jpg" height="800" alt="Site vitrine d’entreprise" loading="lazy"></div>
+          <span class="m-badge case__tag">Web / 2025</span>
+          <div class="case__text"><h3 class="m-text-4 case__name">Site vitrine d’entreprise</h3><p class="m-text-5 case__line">Un site moderne et responsive pour présenter une entreprise, ses services et ses valeurs.</p></div>
+        </li>
+        <li class="case" data-dm-box="work-case">
+          <div class="case__media"><img class="case__img" src="https://images.unsplash.com/photo-1601972599720-36938d4ecd31?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8aGFuZCUyMGhvbGRpbmclMjBzbWFydHBob25lJTIwYXBwJTIwc2NyZWVufGVufDF8MXx8fDE3OTEyMDk3NzJ8MA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=600&amp;h=450&amp;q=60" width="1600" height="1000" alt="Application de gestion" loading="lazy"></div>
+          <span class="m-badge case__tag">Mobile / 2025</span>
+          <div class="case__text"><h3 class="m-text-4 case__name">Application mobile</h3><p class="m-text-5 case__line">Une application mobile pour gérer les activités, simplifier les tâches, suivre les données et gagner en efficacité.</p></div>
+        </li>
+        <li class="case" data-dm-box="work-case">
+          <div class="case__media"><img class="case__img" src="assets/images/Nos_Projets/Dashboard.png" width="1600" height="1000" alt="Tableau de bord analytique" loading="lazy"></div>
+          <span class="m-badge case__tag">Web / 2025</span>
+          <div class="case__text"><h3 class="m-text-4 case__name">Tableau de bord analytique</h3><p class="m-text-5 case__line">Une plateforme de visualisation de données avec indicateurs clés et graphiques.</p></div>
+        </li>
+        <li class="case" data-dm-box="work-case">
+          <div class="case__media"><img class="case__img" src="https://images.unsplash.com/photo-1617825295690-28ae56c56135?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8cGFja2FnaW5nJTIwZGVzaWduJTIwbW9ja3VwJTIwYm94ZXN8ZW58MXwwfHx8MTc5MTIwOTc1MHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=600&amp;h=450&amp;q=60" width="1600" height="1000" alt="E-commerce & plateformes" loading="lazy"></div>
+          <span class="m-badge case__tag">Web, Paiement</span>
+          <div class="case__text"><h3 class="m-text-4 case__name">E-commerce & plateformes</h3><p class="m-text-5 case__line">Boutiques en ligne et plateformes sur mesure, rapides et adaptées à tous les écrans.</p></div>
+        </li>
+        <li class="case" data-dm-box="work-case">
+          <div class="case__media"><img class="case__img" src="assets/images/Nos_Projets/marketing_digital.jpg" width="1600" height="1000" alt="Marketing digital" loading="lazy"></div>
+          <span class="m-badge case__tag">SEO, Réseaux, Pub</span>
+          <div class="case__text"><h3 class="m-text-4 case__name">Marketing digital</h3><p class="m-text-5 case__line">Des campagnes pensées comme une feuille de route : mesurées, ajustées, améliorées chaque mois.</p></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- again: long-term clients: six cards on a wheel that turns with scroll (demo: years of partnership) (animation: scene:again) -->
+<section id="again" data-dm-section="again" aria-labelledby="again-title">
+  <div class="again__stage">
+    <div class="again__head" data-dm-box="again-head@section">
+      <h2 class="m-text-3" id="again-title">Six expertises</h2>
+      <p class="m-text-5 again__lead">Six spécialités complémentaires, une seule équipe. Chaque projet profite de toutes les autres.</p>
+    </div>
+    <div class="again__swing">
+      <ul class="again__wheel" data-dm-items data-dm-box="again-wheel@section">
+        <li class="partner">
+          <div class="partner__card"><img class="partner__img" src="assets\images\Nos_Projets\Devellopement_web.jpg" width="900" height="1125" alt="Développement Web" loading="lazy">
+          <div class="partner__text"><span class="m-badge partner__year">Expertise 01</span><h3 class="m-text-4 partner__name">Développement Web</h3><p class="m-text partner__line">Sites vitrines, e-commerce et plateformes sur mesure.</p></div></div>
+        </li>
+        <li class="partner">
+          <div class="partner__card"><img class="partner__img" src="assets\images\Nos_Projets\App_Mobile.png" width="900" height="1125" alt="Applications Mobiles" loading="lazy">
+          <div class="partner__text"><span class="m-badge partner__year">Expertise 02</span><h3 class="m-text-4 partner__name">Applications Mobiles</h3><p class="m-text partner__line">Android et iOS, performantes et intuitives.</p></div></div>
+        </li>
+        <li class="partner">
+          <div class="partner__card"><img class="partner__img" src="assets/images/Nos_Projets/maquette_site.jpg" width="900" height="1125" alt="UI / UX Design" loading="lazy">
+          <div class="partner__text"><span class="m-badge partner__year">Expertise 03</span><h3 class="m-text-4 partner__name">UI / UX Design</h3><p class="m-text partner__line">Des interfaces élégantes, pensées pour l’usage.</p></div></div>
+        </li>
+        <li class="partner">
+          <div class="partner__card"><img class="partner__img" src="assets/images/Nos_Projets/cloud_devops.jpg" width="900" height="1125" alt="Cloud & DevOps" loading="lazy">
+          <div class="partner__text"><span class="m-badge partner__year">Expertise 04</span><h3 class="m-text-4 partner__name">Cloud & DevOps</h3><p class="m-text partner__line">Déploiement, hébergement et supervision continue.</p></div></div>
+        </li>
+        <li class="partner">
+          <div class="partner__card"><img class="partner__img" src="assets/images/Nos_Projets/Communication.jpg" height="1125" alt="Cybersécurité" loading="lazy">
+          <div class="partner__text"><span class="m-badge partner__year">Expertise 05</span><h3 class="m-text-4 partner__name">Communication</h3><p class="m-text partner__line">Mises à avant de vos activités avec des affiches design, logo digne de ce nom.</p></div></div>
+        </li>
+        <li class="partner">
+          <div class="partner__card"><img class="partner__img" src="assets\images\Nos_Projets\Digital_marketing.jpg" width="900" height="1125" alt="Bases de données" loading="lazy">
+          <div class="partner__text"><span class="m-badge partner__year">Expertise 06</span><h3 class="m-text-4 partner__name">Marketing Digital</h3><p class="m-text partner__line">Comment promouvoir son business.</p></div></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- capabilities: services: five cards that stack as you scroll, each with deliverable badges and a photo (animation: scene:capabilities) -->
+<section id="capabilities" data-dm-section="capabilities" aria-labelledby="capabilities-title">
+  <div class="capabilities__head">
+    <h2 class="m-text-3" id="capabilities-title" data-dm-motion="rise">Nos services</h2>
+    <p class="m-text-5 capabilities__lead">Marketing, développement, design, cloud et conseil : une équipe, de la première idée à la mise en ligne.</p>
+  </div>
+  <ol class="capabilities__deck" data-dm-items data-dm-fixed="5">
+    <li class="service m-surface">
+      <div class="service__text">
+        <h3 class="m-text-4">Marketing digital</h3>
+        <p class="m-text-5 service__line">Stratégie, contenu et publicité mesurée : attirer les bons clients et les garder.</p>
+        <ul class="service__tags" data-dm-items><li class="m-badge">SEO</li><li class="m-badge">Réseaux sociaux</li><li class="m-badge">Publicité en ligne</li><li class="m-badge">E-mailing</li></ul>
+      </div>
+      <div class="service__media" data-dm-motion="iris" data-dm-enter="86%"><img src="assets/images/Nos_Projets/marketing_digital.jpg" width="1200" height="900" alt="Marketing digital" loading="lazy"></div>
+      <span class="service__shade" aria-hidden="true"></span>
+    </li>
+    <li class="service m-surface">
+      <div class="service__text">
+        <h3 class="m-text-4">Développement web & mobile</h3>
+        <p class="m-text-5 service__line">Sites, plateformes et applications Android / iOS conçus pour durer.</p>
+        <ul class="service__tags" data-dm-items><li class="m-badge">Sites vitrines</li><li class="m-badge">E-commerce</li><li class="m-badge">Apps mobiles</li><li class="m-badge">Logiciels sur mesure</li></ul>
+      </div>
+      <div class="service__media" data-dm-motion="iris" data-dm-enter="86%"><img src="https://images.unsplash.com/photo-1783094269325-4ba186e8e01b?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8c2VydmljZSUyMGRlc2slMjBjdXN0b21lciUyMHNtaWxpbmd8ZW58MXwwfHx8MTc5MTIwOTc3NXww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=570&amp;h=713&amp;q=60" width="1200" height="900" alt="Développement web & mobile" loading="lazy"></div>
+      <span class="service__shade" aria-hidden="true"></span>
+    </li>
+    <li class="service m-surface">
+      <div class="service__text">
+        <h3 class="m-text-4">Design & identité</h3>
+        <p class="m-text-5 service__line">Une image de marque claire, des interfaces élégantes et faciles à utiliser.</p>
+        <ul class="service__tags" data-dm-items><li class="m-badge">Logo & branding</li><li class="m-badge">UI / UX</li><li class="m-badge">Maquettes</li><li class="m-badge">Charte graphique</li></ul>
+      </div>
+      <div class="service__media" data-dm-motion="iris" data-dm-enter="86%"><img src="assets\images\Nos_Projets\design_site.jpg" alt="Design & identité" loading="lazy"></div>
+      <span class="service__shade" aria-hidden="true"></span>
+    </li>
+    <li class="service m-surface">
+      <div class="service__text">
+        <h3 class="m-text-4">Cloud, sécurité & infrastructure</h3>
+        <p class="m-text-5 service__line">Mise en ligne, hébergement, supervision et protection de ce qui compte.</p>
+        <ul class="service__tags" data-dm-items><li class="m-badge">Cloud</li><li class="m-badge">Cybersécurité</li><li class="m-badge">Déploiement</li><li class="m-badge">Supervision</li></ul>
+      </div>
+      <div class="service__media" data-dm-motion="iris" data-dm-enter="86%"><img src="assets\images\Nos_Projets\Securite.jpg" width="1200" height="900" alt="Cloud, sécurité & infrastructure" loading="lazy"></div>
+      <span class="service__shade" aria-hidden="true"></span>
+    </li>
+    <li class="service m-surface">
+      <div class="service__text">
+        <h3 class="m-text-4">Consulting IT & maintenance</h3>
+        <p class="m-text-5 service__line">Conseils, stratégie digitale et accompagnement continu après la livraison.</p>
+        <ul class="service__tags" data-dm-items><li class="m-badge">Audit</li><li class="m-badge">Stratégie digitale</li><li class="m-badge">Support</li><li class="m-badge">Mises à jour</li></ul>
+      </div>
+      <div class="service__media" data-dm-motion="iris" data-dm-enter="86%"><img src="https://images.unsplash.com/photo-1512758017271-d7b84c2113f1?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8d29ya3Nob3AlMjBzdGlja3klMjBub3RlcyUyMHdhbGx8ZW58MXwwfHx8MTc5MTIwOTc1MHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=600&amp;h=450&amp;q=60" width="1200" height="900" alt="Consulting IT & maintenance" loading="lazy"></div>
+      <span class="service__shade" aria-hidden="true"></span>
+    </li>
+  </ol>
+</section>
+
+<!-- method: process: four steps beside a ring the scroll draws round (demo: Listen, Make, Measure, Again) (animation: scene:method) -->
+<section id="method" data-dm-section="method" aria-labelledby="method-title">
+  <div class="method__head">
+    <h2 class="m-text-3" id="method-title" data-dm-motion="rise">Notre méthode</h2>
+    <p class="m-text-5 method__lead" data-dm-motion="ink" data-dm-split="words">Chaque projet suit la même boucle en quatre étapes. La quatrième est celle que beaucoup oublient, et c’est là que naissent les meilleurs résultats.</p>
+  </div>
+  <div class="method__body">
+    <div class="method__ring" aria-hidden="true">
+      <svg class="method__svg" viewBox="0 0 400 400"><circle class="method__track" cx="200" cy="200" r="170"/><circle class="method__arc" cx="200" cy="200" r="170" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="0"/></svg>
+      <span class="method__station" style="--x:0;--y:-1"></span>
+      <span class="method__station" style="--x:1;--y:0"></span>
+      <span class="method__station" style="--x:0;--y:1"></span>
+      <span class="method__station" style="--x:-1;--y:0"></span>
+      <span class="method__arm"><span class="method__runner"></span></span>
+    </div>
+    <ol class="method__steps" data-dm-items data-dm-fixed="4">
+      <li class="step"><h3 class="m-text-4">Écouter</h3><p class="m-text-5 step__text">Comprendre votre activité, vos clients et vos objectifs avant de dessiner ou de coder quoi que ce soit.</p></li>
+      <li class="step"><h3 class="m-text-4">Concevoir</h3><p class="m-text-5 step__text">Maquettes, prototypes et premières versions testables, pour valider vite et corriger tôt.</p></li>
+      <li class="step"><h3 class="m-text-4">Livrer</h3><p class="m-text-5 step__text">Code propre, sécurisé et évolutif, mis en ligne dans les délais convenus.</p></li>
+      <li class="step"><h3 class="m-text-4">Améliorer</h3><p class="m-text-5 step__text">Maintenance, mises à jour et support continu : nous restons à vos côtés après la livraison.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- studio: team and careers: photo collage that deals out from a pile, with open roles (animation: scene:studio) -->
+<section id="studio" data-dm-section="studio" aria-labelledby="studio-title">
+  <div class="studio__head">
+    <h2 class="m-text-3" id="studio-title">Dans les coulisses</h2>
+    <p class="m-text-5 studio__lead" data-dm-motion="ink" data-dm-split="words">Huit jeunes talents réunis à Bukavu, chacun spécialiste d’un domaine du numérique. Une équipe soudée qui travaille ensemble, de A à Z, avec le respect des délais et de la qualité.</p>
+  </div>
+  <div class="studio__collage" data-dm-box="studio-collage@section">
+    <figure class="shot shot--wide" style="--studio-tilt: -8deg" data-dm-box="studio-shot"><img src="https://images.unsplash.com/photo-1787647559705-d2ad3322020e?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8Y3JlYXRpdmUlMjB0ZWFtJTIwbWVldGluZyUyMHN0dWRpb3xlbnwxfDB8fHwxNzkxMjA5NzQ5fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=570&amp;h=380&amp;q=60" width="1400" height="933" alt="L’équipe Digital Mind en réunion" loading="lazy"></figure>
+    <figure class="shot shot--tall" style="--studio-tilt: 6deg" data-dm-box="studio-shot"><img src="https://images.unsplash.com/photo-1643373977342-73cfc7cc0c5e?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8cGVvcGxlJTIwbGF1Z2hpbmclMjBvZmZpY2V8ZW58MXwxfHx8MTc5MTIwOTc1MHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=280&amp;h=373&amp;q=60" width="900" height="1200" alt="Deux collègues qui rient ensemble" loading="lazy"></figure>
+    <figure class="shot shot--tall" style="--studio-tilt: -4deg" data-dm-box="studio-shot"><img src="https://images.unsplash.com/photo-1745434159123-4908d0b9df94?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8cGVvcGxlJTIwbGF1Z2hpbmclMjBvZmZpY2V8ZW58MXwxfHx8MTc5MTIwOTc1MHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=280&amp;h=373&amp;q=60" width="900" height="1200" alt="Une designer souriante" loading="lazy"></figure>
+    <figure class="shot shot--wide" style="--studio-tilt: 9deg" data-dm-box="studio-shot"><img src="https://images.unsplash.com/photo-1787647560262-ebfcf6c5f979?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8M3x8Y3JlYXRpdmUlMjB0ZWFtJTIwbWVldGluZyUyMHN0dWRpb3xlbnwxfDB8fHwxNzkxMjA5NzQ5fDA&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=570&amp;h=380&amp;q=60" width="1400" height="933" alt="Quatre personnes qui collaborent" loading="lazy"></figure>
+    <figure class="shot shot--wide" style="--studio-tilt: -6deg" data-dm-box="studio-shot"><img src="https://images.unsplash.com/photo-1623652653308-d49d335c92eb?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8d29ya3Nob3AlMjBzdGlja3klMjBub3RlcyUyMHdhbGx8ZW58MXwwfHx8MTc5MTIwOTc1MHww&amp;ixlib=rb-4.1.0&amp;auto=format&amp;fit=crop&amp;w=570&amp;h=380&amp;q=60" width="1400" height="933" alt="Atelier d’idées avec des notes" loading="lazy"></figure>
+    <div class="studio__roles">
+      <h3 class="m-text-7" data-dm-motion="rise">Nos valeurs</h3>
+      <ul data-dm-items>
+        <li class="role"><span class="m-text-7">Innovation constante</span><span class="m-text-6 role__place">Toujours</span></li>
+        <li class="role"><span class="m-text-7">Une équipe passionnée</span><span class="m-text-6 role__place">Ensemble</span></li>
+        <li class="role"><span class="m-text-7">Qualité avant tout</span><span class="m-text-6 role__place">Chaque projet</span></li>
+      </ul>
+      <a class="m-link" href="mailto:contact@digitalmind.cd"><span class="m-link__label">digitalmind243@gmail.com</span><svg class="m-link__arrow" viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- team: ajouter un membre = copier un <li class="tm-card"> ; le défilement s'adapte tout seul -->
+<!-- team : ajouter un membre = copier un <li class="tm-person"> ; la grille et le défilement du bas s'adaptent tout seuls -->
+<section id="team" class="dm-team" aria-labelledby="team-title">
+  <div class="dm-team__head"><h2 class="m-text-3" id="team-title">Les membres</h2><p class="m-text-5">Une équipe jeune, qualifiée et engagée. Des profils complémentaires, une même vision : innover ensemble.</p></div>
+  <ul class="dm-grid">
+    <li class="tm-person"><div class="tm-person__photo"><img src="assets/images/team/Iragi Nshagali.jpg" data-photo="assets/images/team/Iragi Nshagali.jpg" width="400" height="500" alt="Iragi Nshagali" loading="lazy"></div><h3 class="tm-person__name">Iragi Nshagali</h3><p class="tm-person__role">CEO, Design Graphic & Web Dev</p><p class="tm-person__bio">Pilote la vision de Digital Mind en concevant son identité visuelle, conçoit des applications web de bout en bout.</p><ul class="tm-tags"><li>Direction</li><li>Web Dev</li></ul></li>
+    <li class="tm-person"><div class="tm-person__photo"><img src="assets/images/team/Metoushela Walker.jpg" data-photo="assets/images/team/Metoushela Walker.jpg" width="400" height="500" alt="Methoushela Walker" loading="lazy"></div><h3 class="tm-person__name">Methoushela Fataki</h3><p class="tm-person__role">CTO, Devops & Clouds</p><p class="tm-person__bio">Supervise toute la partie technique de l'entreprise, gère les serveurs et infrastrutures cloud ainsi que le déploiement des applications.</p><ul class="tm-tags"><li>Full-Stack</li><li>Clouds</li></ul></li>
+    <li class="tm-person"><div class="tm-person__photo"><img src="assets/images/team/Alexian Bulonze.jpg" data-photo="assets/images/team/Alexian Bulonze.JPG" width="400" height="500" alt="Alexian Bulonze" loading="lazy"></div><h3 class="tm-person__name">Alexian Bulonze</h3><p class="tm-person__role">COO & Développeur Full-Stack</p><p class="tm-person__bio">Organise et coordonne les activités quotidiennes, Transforme les besoins des clients en sites et plateformes fiables.</p><ul class="tm-tags"><li>Full-Stack</li><li>Plateformes</li></ul></li>
+    <li class="tm-person"><div class="tm-person__photo"><img src="assets/images/team/Jahnovic Moke.png" data-photo="assets/images/team/Jahnovic Moke.png" width="400" height="500" alt="Jahnovic Moke" loading="lazy"></div><h3 class="tm-person__name">Jahnovic Moke</h3><p class="tm-person__role">Community Manager</p><p class="tm-person__bio">Anime les réseaux sociaux de Digital Mind, Développe la communauté en ligne et l'entretien des relations avec les clients sur les plateformes sociales.</p><ul class="tm-tags"><li>Management</li><li>Web Dev</li></ul></li>
+    <li class="tm-person"><div class="tm-person__photo"><img src="assets/images/team/Benedit Saleh.png" data-photo="assets/images/team/Benedit Saleh.png" width="400" height="500" alt="Sadiki Salehe" loading="lazy"></div><h3 class="tm-person__name">Benedit Saleh</h3><p class="tm-person__role"> UI / UX Design & Backend Dev</p><p class="tm-person__bio">Conçoit les interfaces et améliore l'experience des utilisateurs.</p><ul class="tm-tags"><li>UI</li><li>UX</li></ul></li>
+    <li class="tm-person"><div class="tm-person__photo"><img src="assets/images/team/David Kizibisha.jpg" data-photo="assets/images/team/David Kizibisha.jpg" width="400" height="500" alt="David Kizibisha" loading="lazy"></div><h3 class="tm-person__name">David Kizibisha</h3><p class="tm-person__role">Dev Frontend</p><p class="tm-person__bio">Transforme les maquettes en interfaces fonctionnelles et travaille sur l'expérience visuelle et l'interactivité.</p><ul class="tm-tags"><li>Web Dev</li><li>Responsive</li></ul></li>
+    <li class="tm-person"><div class="tm-person__photo"><img src="assets/images/team/Shalom Kika.jpg" data-photo="assets/images/team/Shalom Kika.jpg" width="400" height="500" alt="David Kizibisha" loading="lazy"></div><h3 class="tm-person__name">Shalom Kika</h3><p class="tm-person__role">Créateur de contenu</p><p class="tm-person__bio">Imagine et produit des contenus numériques (Réalise des vidéos, visuels et publications).</p><ul class="tm-tags"><li>Streamer</li><li>Montage</li></ul></li>
+    <li class="tm-person"><div class="tm-person__photo"><img src="assets/images/team/Josue Barhemula.jpg" data-photo="assets/images/team/Josue Barhemula.jpg" width="400" height="500" alt="Josué Barhemula" loading="lazy"></div><h3 class="tm-person__name">Josué Barhemula</h3><p class="tm-person__role">Chef Marketing</p><p class="tm-person__bio">Elabore les stratégies marketing, fait connaître les services de Digital Mind.</p><ul class="tm-tags"><li>Web Dev</li><li>Marketing</li></ul></li>
+  </ul>
+</section>
+<section class="dm-marquee" aria-label="Domaines d’expertise"><ul class="dm-marquee__track"><li class="m-text-5">Développement Web<img class="dm-sep" src="assets/images/logo-blue.png" alt="" width="12" height="27"></li><li class="m-text-5">Applications Mobiles<img class="dm-sep" src="assets/images/logo-blue.png" alt="" width="12" height="27"></li><li class="m-text-5">Logiciels & Outils<img class="dm-sep" src="assets/images/logo-blue.png" alt="" width="12" height="27"></li><li class="m-text-5">UI / UX Design<img class="dm-sep" src="assets/images/logo-blue.png" alt="" width="12" height="27"></li><li class="m-text-5">Bases de données<img class="dm-sep" src="assets/images/logo-blue.png" alt="" width="12" height="27"></li><li class="m-text-5">Déploiement & Maintenance<img class="dm-sep" src="assets/images/logo-blue.png" alt="" width="12" height="27"></li><li class="m-text-5">Marketing digital<img class="dm-sep" src="assets/images/logo-blue.png" alt="" width="12" height="27"></li><li class="m-text-5">Cybersécurité<img class="dm-sep" src="assets/images/logo-blue.png" alt="" width="12" height="27"></li><li class="m-text-5">Cloud<img class="dm-sep" src="assets/images/logo-blue.png" alt="" width="12" height="27"></li><li class="m-text-5">Consulting IT<img class="dm-sep" src="assets/images/logo-blue.png" alt="" width="12" height="27"></li></ul><ul class="dm-marquee__track" aria-hidden="true"><li class="m-text-5">Développement Web<img class="dm-sep" src="assets/images/logo-blue.png" alt="" width="12" height="27"></li><li class="m-text-5">Applications Mobiles<img class="dm-sep" src="assets/images/logo-blue.png" alt="" width="12" height="27"></li><li class="m-text-5">Logiciels & Outils<img class="dm-sep" src="assets/images/logo-blue.png" alt="" width="12" height="27"></li><li class="m-text-5">UI / UX Design<img class="dm-sep" src="assets/images/logo-blue.png" alt="" width="12" height="27"></li><li class="m-text-5">Bases de données<img class="dm-sep" src="assets/images/logo-blue.png" alt="" width="12" height="27"></li><li class="m-text-5">Déploiement & Maintenance<img class="dm-sep" src="assets/images/logo-blue.png" alt="" width="12" height="27"></li><li class="m-text-5">Marketing digital<img class="dm-sep" src="assets/images/logo-blue.png" alt="" width="12" height="27"></li><li class="m-text-5">Cybersécurité<img class="dm-sep" src="assets/images/logo-blue.png" alt="" width="12" height="27"></li><li class="m-text-5">Cloud<img class="dm-sep" src="assets/images/logo-blue.png" alt="" width="12" height="27"></li><li class="m-text-5">Consulting IT<img class="dm-sep" src="assets/images/logo-blue.png" alt="" width="12" height="27"></li></ul></section>
+
+<!-- journal: news and articles: four stories beside a sticky photo frame (animation: scene:journal) -->
+<section id="journal" data-dm-section="journal" aria-labelledby="journal-title">
+  <div class="journal__head">
+    <h2 class="m-text-3" id="journal-title" data-dm-motion="rise">Conseils & ressources</h2>
+  </div>
+  <div class="journal__body">
+    <div class="journal__frame" data-dm-items data-dm-fixed="4">
+      <img class="journal__shot" src="assets\images\Nos_Projets\terre.jpg" width="1000" height="1250" alt="" loading="lazy">
+      <img class="journal__shot" src="assets\images\Nos_Projets\Securite_conseil.jpg" width="1000" height="1250" alt="" loading="lazy">
+      <img class="journal__shot" src="assets\images\Nos_Projets\Cloud_Conseil.jpg" width="1000" height="1250" alt="" loading="lazy">
+      <img class="journal__shot" src="assets\images\Nos_Projets\Design_UI.png" width="1000" height="1250" alt="" loading="lazy">
+    </div>
+    <ol class="journal__list" data-dm-items data-dm-fixed="4">
+      <li class="story"><p class="m-text-6 story__meta"><span>Marketing &amp; IA</span> / Conseil</p><h3 class="m-text-7">L’IA prépare, l’humain décide</h3><p class="m-text story__text">Utilisez l’IA pour trouver des idées de contenus, résumer vos retours clients et tester plusieurs titres. Gardez toujours une personne pour la voix de votre marque et la vérification des faits.</p></li>
+      <li class="story"><p class="m-text-6 story__meta"><span>Sécurité</span> / Conseil</p><h3 class="m-text-7">La double authentification, partout et dès aujourd’hui</h3><p class="m-text story__text">Un mot de passe seul ne suffit plus. Ajoutez un second facteur sur vos e-mails, vos réseaux sociaux et votre hébergement, et conservez une sauvegarde hors ligne de vos données essentielles.</p></li>
+      <li class="story"><p class="m-text-6 story__meta"><span>Cloud</span> / Conseil</p><h3 class="m-text-7">Migrer par étapes plutôt que d’un seul bloc</h3><p class="m-text story__text">Commencez par un service simple, comme la messagerie ou le stockage de fichiers, mesurez les coûts et la performance, puis déplacez le reste progressivement. Vous gardez le contrôle et limitez les risques.</p></li>
+      <li class="story"><p class="m-text-6 story__meta"><span>Design UI / UX</span> / Conseil</p><h3 class="m-text-7">Une seule action principale par page</h3><p class="m-text story__text">Chaque page doit pousser un geste clair : appeler, demander un devis, s’inscrire. Réduisez le reste, testez deux versions de votre bouton et gardez celle qui convertit le mieux.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- faq: questions and answers (native <details>) -->
+<section id="faq" data-dm-section="faq" aria-labelledby="faq-title">
+  <h2 class="m-text-3 faq__title" id="faq-title" data-dm-motion="rise">Questions fréquentes</h2>
+  <div class="faq__list" data-dm-items>
+    <details class="faq__item"><summary class="m-text-7">Quels services proposez-vous ?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Marketing digital, développement web et mobile, logiciels sur mesure, design UI / UX, cloud, cybersécurité, déploiement et maintenance.</p></details>
+    <details class="faq__item"><summary class="m-text-7">Comment démarre un projet ?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Par un échange pour comprendre votre besoin, puis une proposition claire : périmètre, délais et budget. Écrivez-nous via le formulaire.</p></details>
+    <details class="faq__item"><summary class="m-text-7">Travaillez-vous sur mesure ?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Oui. Nous concevons des solutions adaptées à vos objectifs, qu’il s’agisse d’un site, d’une application ou d’un outil métier.</p></details>
+    <details class="faq__item"><summary class="m-text-7">Assurez-vous la maintenance ?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">Oui : mise en ligne, hébergement, supervision, mises à jour et support technique continu.</p></details>
+    <details class="faq__item"><summary class="m-text-7">Où êtes-vous basés ?<span class="faq__mark" aria-hidden="true"></span></summary><p class="m-text faq__answer">À Bukavu, en RDC. Nous sommes disponibles du lundi au vendredi, de 08h à 18h.</p></details>
+  </div>
+</section>
+
+<!-- contact: violet contact field: big "Let's talk", email, two offices with phones, and a form (placeholders) (animation: scene:contact) -->
+<section id="contact" data-dm-section="contact" aria-labelledby="contact-title">
+  <h2 class="m-text-3 contact__title" id="contact-title" style="--len:10"><span class="contact__voice">Parlons-en</span></h2>
+  <div class="contact__grid">
+    <div class="contact__info">
+      <p class="m-text-5 contact__lead">Une idée, un besoin, une question ? L’équipe Digital Mind est à votre écoute et vous répond rapidement.</p>
+      <a class="contact__mail" href="mailto:contact@digitalmind.cd"><span>digitalmind243@gmail.com</span></a>
+      <dl class="contact__places"><div><dt class="m-text-7">Ville</dt><dd class="m-text">Bukavu, RDC</dd></div><div><dt class="m-text-7">Disponibilité</dt><dd class="m-text">Lun – Ven : 08h – 18h</dd></div></dl>
+    </div>
+    <form class="contact__form m-surface">
+      <div class="contact__pair">
+        <label class="m-text-6">Nom complet<input class="m-field" name="name" type="text" autocomplete="name" required></label>
+        <label class="m-text-6">Email<input class="m-field" name="email" type="email" autocomplete="email" required></label>
+      </div>
+      <div class="contact__pair">
+        <label class="m-text-6">Entreprise<input class="m-field" name="company" type="text" autocomplete="organization"></label>
+        <label class="m-text-6">Sujet<select class="m-field" name="topic"><option>Développement web</option><option>Application mobile</option><option>Logiciel sur mesure</option><option>Design UI / UX</option><option>Marketing digital</option><option>Autre demande</option></select></label>
+      </div>
+      <label class="m-text-6">Votre message<textarea class="m-field" name="message" rows="3" required></textarea></label>
+      <div class="contact__actions">
+        <button class="m-btn" type="submit"><span class="m-btn__label">Envoyer le message</span></button>
+        <p class="m-text contact__status" role="status" aria-live="polite" data-success="Merci ! Nous vous répondrons très vite." data-error="Ajoutez votre nom, un e-mail valide et quelques mots sur votre projet."></p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- footer: salutation finale, colonnes de liens, newsletter et copyright (animation : scene:footer) -->
+<footer id="footer" data-dm-section="footer">
+  <p class="m-text-2 footer__bye" style="--len:5"><span class="footer__word">Merci</span></p>
+  <div class="footer__grid">
+    <nav class="footer__col" aria-label="Footer">
+      <p class="m-text-6 footer__label">Explorer</p>
+      <a class="m-link-2" href="#work">Projets</a>
+      <a class="m-link-2" href="#capabilities">Services</a>
+      <a class="m-link-2" href="#method">Méthode</a>
+      <a class="m-link-2" href="#studio">Équipe</a>
+      <a class="m-link-2" href="#journal">Conseils</a>
+    </nav>
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">Contact</p>
+      <a class="m-link-2" href="mailto:contact@digitalmind.cd">contact@digitalmind.cd</a>
+      <a class="m-link-2" href="#contact">Bukavu, RDC</a>
+      <a class="m-link-2" href="#contact">Lun – Ven : 08h – 18h</a>
+    </div>
+    <div class="footer__col">
+      <p class="m-text-6 footer__label">Services</p>
+      <a class="m-link-2" href="#capabilities">Marketing digital</a>
+      <a class="m-link-2" href="#capabilities">Web &amp; mobile</a>
+      <a class="m-link-2" href="#capabilities">Cloud &amp; sécurité</a>
+    </div>
+    <form class="footer__news">
+      <label class="m-text-7" for="news-email">Restez informé, une fois par mois</label>
+      <div class="footer__field">
+        <input class="m-field" id="news-email" name="email" type="email" autocomplete="email" placeholder="Votre e-mail" required>
+        <button class="m-icon" type="submit" aria-label="S’abonner"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></button>
+      </div>
+      <p class="m-text-6 footer__note" role="status" aria-live="polite" data-idle="Pas de spam, un e-mail par mois." data-success="C’est noté. À bientôt !" data-error="Entrez une adresse e-mail valide.">Pas de spam, un e-mail par mois.</p>
+    </form>
+  </div>
+  <div class="footer__legal m-text-6"><p>© 2026 Digital Mind</p><p>Fait à Bukavu, RDC</p></div>
+</footer>
+
+
+
+<script src="js/motion.js"></script>
+
+<script src="js/dot-grid.js" defer></script>
+<script src="js/hero-logo.js" defer></script>
+<script src="js/team.js" defer></script>
+</body>
+</html>

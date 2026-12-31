@@ -1,0 +1,10 @@
+/* DotGrid : conteneur du fond de points (le canvas est créé par js/dot-grid.js) */
+.dot-grid {
+  position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none;
+  --dg-rgb: 157 176 211;          /* points au repos (thème sombre) */
+  --dg-accent-rgb: 96 156 255;    /* points proches du curseur */
+  -webkit-mask-image: radial-gradient(130% 95% at 50% 40%, #000 45%, rgba(0,0,0,.35) 100%);
+          mask-image: radial-gradient(130% 95% at 50% 40%, #000 45%, rgba(0,0,0,.35) 100%);
+}
+/* variante pour fond clair : <div class="dot-grid" data-dot-grid data-tone="light"> */
+.dot-grid[data-tone="light"] { --dg-rgb: 78 93 124; --dg-accent-rgb: 47 107 255; }
